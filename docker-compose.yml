@@ -1,0 +1,11 @@
+services:
+  version-tracker:
+    build: .
+    ports:
+      - "${WEB_PORT}:3000"
+    volumes:
+      - ./data:/app/data
+    environment:
+      CHECK_HOURS: 6
+      GITHUB_TOKEN: ${GITHUB_TOKEN:-}
+    restart: unless-stopped

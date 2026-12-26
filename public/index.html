@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>App version tracker</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Track app versions</h1>
+  <button id="check">Check now</button>
+</header>
+<p id="summary"></p>
+<form id="add">
+  <input name="name" placeholder="Name, example: Immich" required>
+  <input name="repo" placeholder="immich-app/immich" required>
+  <input name="installed" placeholder="Tag, example: v1.0.0" required>
+  <button>Add app</button>
+</form>
+<p id="message" role="alert"></p>
+<ul id="list"></ul>
+<script src="script.js"></script>
+</body>
+</html>
