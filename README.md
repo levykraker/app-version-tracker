@@ -1,4 +1,4 @@
-# app-version-tracker
+# APP-version-tracker
 
 A small self-hosted dashboard that tracks the versions of the apps you run and tells you when a newer GitHub release is available.
 Simple and clean. Created for homelab.
@@ -44,6 +44,8 @@ npm start
 
 ### Docker
 
+Add to .env WEB_PORT and run:
+
 ```bash
 docker compose up -d --build
 ```
@@ -54,7 +56,7 @@ Then open http://localhost:3000.
 
 | Variable       | Default | Description                                                 |
 | -------------- | ------- | ----------------------------------------------------------- |
-| `PORT`         | `3000`  | HTTP port (with Docker, also update the port mapping)       |
+| `PORT`         | `3000`  | HTTP port (with Docker Compose update the .env ${WEB_PORT}) |
 | `CHECK_HOURS`  | `6`     | Hours between automatic checks                              |
 | `GITHUB_TOKEN` | none    | Raises the GitHub API rate limit above 60 requests per hour |
 
